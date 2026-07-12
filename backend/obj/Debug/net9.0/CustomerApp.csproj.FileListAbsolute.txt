@@ -149,3 +149,4 @@ D:\Projects\customer-management-monorepo - Lasa\customer-management-monorepo - L
 D:\Projects\customer-management-monorepo - Lasa\customer-management-monorepo - Lasa\backend\obj\Debug\net9.0\CustomerApp.pdb
 D:\Projects\customer-management-monorepo - Lasa\customer-management-monorepo - Lasa\backend\obj\Debug\net9.0\CustomerApp.genruntimeconfig.cache
 D:\Projects\customer-management-monorepo - Lasa\customer-management-monorepo - Lasa\backend\obj\Debug\net9.0\ref\CustomerApp.dll
+D:\Projects\customer-management-monorepo - Lasa\customer-management-monorepo - Lasa\backend\obj\Debug\net9.0\CustomerApp.sourcelink.json

@@ -1,6 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite("Data Source=customers.db"));
+builder.Services.AddScoped<ICustomerService, CustomerService>();
+builder.Services.AddControllers();
 builder.Services.AddCors(options => {
     options.AddPolicy("DevPolicy", policy => {
         policy.AllowAnyOrigin().AllowAnyMethod().AllowAnyHeader();
@@ -12,6 +14,5 @@ using (var scope = app.Services.CreateScope()) {
     db.Database.EnsureCreated(); 
 }
 app.UseCors("DevPolicy");
-app.MapGet("/api/customers", async (AppDbContext db) => Results.Ok(await db.Customers.ToListAsync()));
-app.MapPost("/api/customers", () => Results.StatusCode(501));
+app.MapControllers();
 app.Run();

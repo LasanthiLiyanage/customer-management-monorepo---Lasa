@@ -1,0 +1,7 @@
+backend/bin/
+backend/obj/
+backend/customers.db
+backend/customers.db-shm
+backend/customers.db-wal
+frontend/node_modules/
+frontend/dist/
